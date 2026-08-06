@@ -1,21 +1,46 @@
 {
   "name": "fullcalendar",
   "version": "1.6.7",
+  "description": "Full-sized drag & drop event calendar",
+  "main": "fullcalendar.js",
+  "author": {
+    "name": "Adam Shaw",
+    "email": "arshaw@arshaw.com",
+    "url": "http://arshaw.com/"
+  },
+  "license": "MIT",
+  "homepage": "http://arshaw.com/fullcalendar/",
+  "bugs": {
+    "url": "http://code.google.com/p/fullcalendar/issues/list"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/arshaw/fullcalendar.git"
   },
-  "devDependencies": {
-    "underscore": "~1.4.4",
-    "grunt": "~0.4.0",
-    "grunt-contrib-concat": "~0.1.2",
-    "grunt-contrib-uglify": "~0.1.1",
-    "grunt-contrib-copy": "~0.4.0",
-    "grunt-contrib-compress": "~0.4.0",
-    "grunt-contrib-clean": "~0.4.0",
-    "lumbar": "~2.0.0-beta19"
-  },
+  "keywords": [
+    "calendar",
+    "event",
+    "full-sized"
+  ],
   "scripts": {
-    "install": "bower install"
+    "build": "grunt archive",
+    "dev": "grunt dev",
+    "modules": "grunt modules",
+    "watch": "./build/watch",
+    "clean": "grunt clean"
+  },
+  "dependencies": {
+    "jquery": "^3.7.1",
+    "jquery-ui": "^1.14.1"
+  },
+  "devDependencies": {
+    "grunt": "~0.4.0",
+    "grunt-contrib-clean": "~0.4.0",
+    "grunt-contrib-compress": "~0.4.0",
+    "grunt-contrib-concat": "~0.1.2",
+    "grunt-contrib-copy": "~0.4.0",
+    "grunt-contrib-uglify": "~0.1.1",
+    "lumbar": "~2.0.0-beta19",
+    "underscore": "~1.4.4"
   }
 }
