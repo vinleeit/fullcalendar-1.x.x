@@ -19,7 +19,7 @@
 			rounded: true,
 			imgpath: "",
 			themepath: "https://ajax.googleapis.com/ajax/libs/jqueryui/",
-			jqueryuiversion: "1.8.10",
+			jqueryuiversion: "1.14.1",
 			initialtext: "Switch Theme",
 			buttonpretext: "Theme:",
 			closeonselect: true,

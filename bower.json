@@ -2,13 +2,13 @@
   "name": "fullcalendar",
   "version": "1.6.7",
   "dependencies": {
-    "jquery": "~1.10.2"
+    "jquery": "~3.7.1"
   },
   "devDependencies": {
-    "jquery-ui": "~1.10.3"
+    "jquery-ui": "jquery/jquery-ui#1.14.1"
   },
   "optionalDependencies": {
-    "jquery-ui": "~1.10.3"
+    "jquery-ui": "jquery/jquery-ui#1.14.1"
   },
   "title": "FullCalendar",
   "description": "Full-sized drag & drop event calendar",
