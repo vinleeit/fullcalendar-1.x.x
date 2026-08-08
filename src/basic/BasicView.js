@@ -141,7 +141,7 @@ function BasicView(element, calendar, viewName) {
 		bodyCells = body.find('.fc-day');
 		bodyFirstCells = bodyRows.find('td:first-child');
 
-		firstRowCellInners = bodyRows.eq(0).find('.fc-day > div');
+		firstRowCellInners = bodyRows.eq(0).find('.fc-day');
 		firstRowCellContentInners = bodyRows.eq(0).find('.fc-day-content > div');
 		
 		markFirstLast(head.add(head.find('tr'))); // marks first+last tr/th's
